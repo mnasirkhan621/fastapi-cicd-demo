@@ -27,4 +27,4 @@ jobs:
           context: .
           push: true
           # Replace 'your-username' with your actual Docker Hub username below
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/fastapi-cicd:latest
+          tags: ${{ secrets.mnasirkhan621}}/fastapi-cicd:latest
